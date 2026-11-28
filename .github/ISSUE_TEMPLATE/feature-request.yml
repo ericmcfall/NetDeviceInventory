@@ -1,0 +1,25 @@
+name: Suggest an improvement
+description: Something the inventory could do, or do better.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everything you write here is public**, so leave out the details of your own network.
+
+        For an idea you'd like to talk over first, start a discussion in [Ideas](https://github.com/ericmcfall/NetDeviceInventory/discussions/categories/ideas) instead.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The job you need done, and what gets in the way today, rather than the solution you have in mind.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you manage at the moment?

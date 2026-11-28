@@ -1,0 +1,62 @@
+name: Report a problem
+description: Something doesn't work, or doesn't work the way the user guide says it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this.
+
+        **Everything you write here is public.** Leave out anything about your own network, or replace it with made-up values such as `10.0.0.5` or `printer.example.com`: IP addresses, MAC addresses, Device and server names, Subnets, SNMP community strings and credentials, email addresses and webhook URLs. If you can make the problem happen in the Demo inventory (**Try the demo** in the release zip), nothing about your network needs sharing at all.
+
+        For a security problem, don't use this form: [report it privately](https://github.com/ericmcfall/NetDeviceInventory/security/advisories/new) instead.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The user guide in the inventory (Help in the sidebar) shows it at the top. It's also listed in Settings > Apps > Installed apps.
+      placeholder: "1.9.3"
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does it happen?
+      options:
+        - In the installed inventory
+        - In the Demo inventory
+        - Installing, upgrading or uninstalling
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: Windows Server 2022
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you saw, including any message, word for word. A screenshot helps, once your network's details are blanked out.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can it be made to happen again?
+      placeholder: |
+        1. Sign in as an Operator.
+        2. Open the Devices list.
+        3. ...
+  - type: textarea
+    id: logs
+    attributes:
+      label: Anything from the logs
+      description: For installing or upgrading, C:\ProgramData\NetDeviceInventory\install-log.txt. For the running service, the Application event log. Blank out your network's details first.
+      render: text

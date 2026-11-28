@@ -4,8 +4,6 @@ Network Device Inventory is a Windows service that Scans your network's Subnets 
 
 A one-off network scan gives you a snapshot with no memory. This keeps the memory. It knows which Devices someone has already identified, tells you when something new turns up or a Device you care about goes Missing, and records every Change with who or what made it.
 
-It's an internal tool, built for one organisation's LAN of roughly 100 to 1,000 Devices across several VLANs.
-
 ## What it does
 
 - **Scans on a schedule.** Every Subnet in the Scan list is Scanned every 15 minutes by default. An Admin can change the Scan interval, start a Scan at any time, or Pause the inventory so it doesn't touch the network on its own. Pages update live while Scans run.
@@ -87,6 +85,14 @@ What the Demo inventory does:
 ## The user guide
 
 [The user guide](https://ericmcfall.github.io/NetDeviceInventory/) explains how to use every part of the inventory, for Viewers, Operators and Admins, and defines every term it uses, such as Device, Subnet, Scan, Missing, Inconclusive, Watched and Protected. It's one web page, and you'll find it in three places: online at <https://ericmcfall.github.io/NetDeviceInventory/>, in the release as `User guide.html`, and in the installed inventory at `https://<server-name>/guide` (Help in the sidebar opens it).
+
+## Questions, problems and ideas
+
+- **Questions**, and ideas you'd like to talk over: [Discussions](https://github.com/ericmcfall/NetDeviceInventory/discussions).
+- **Something that doesn't work**, or an improvement you'd like: [Issues](https://github.com/ericmcfall/NetDeviceInventory/issues). The form asks for what's needed.
+- **A security problem:** don't post it publicly. [SECURITY.md](SECURITY.md) says how to report it privately.
+
+Everything in Discussions and Issues is public, so leave out your network's addresses, names and credentials. If you can show the problem in the Demo inventory, nothing about your network needs sharing at all.
 
 ## Licence
 
