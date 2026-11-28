@@ -1,0 +1,33 @@
+Network Device Inventory licence
+
+Copyright (c) 2026 Eric McFall. All rights reserved.
+
+This licence covers the Network Device Inventory release zips published at
+https://github.com/ericmcfall/NetDeviceInventory/releases and everything in them
+(together, "the Software"). The source code of the Software is not covered and
+is not public.
+
+You may, free of charge:
+
+1. Download, install and use the Software, for any purpose, including at work
+   and in a business.
+2. Give or send copies of an unchanged release zip to others, as long as you
+   charge nothing for it and this licence stays with it.
+
+You may not:
+
+1. Change, decompile, disassemble or reverse engineer the Software, except
+   where the law allows it despite this restriction.
+2. Sell, rent or sublicense the Software, or include it in something you sell.
+3. Remove or change any copyright notice, licence or signature in the Software.
+
+Third-party components included in the Software, such as the .NET runtime,
+SQLite and the Inter and JetBrains Mono fonts, are covered by their own
+licences, which come with them.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT
+HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OF OR OTHER DEALINGS IN THE SOFTWARE.
